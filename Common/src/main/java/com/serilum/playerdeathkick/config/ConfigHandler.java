@@ -1,6 +1,6 @@
 package com.serilum.playerdeathkick.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.playerdeathkick.util.Reference;
 
 import java.util.Arrays;

@@ -1,7 +1,7 @@
 package com.serilum.playerdeathkick;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.playerdeathkick.forge.config.IntegrateForgeConfig;
 import com.serilum.playerdeathkick.forge.events.ForgeDeathEvent;
 import com.serilum.playerdeathkick.util.Reference;

@@ -1,5 +1,5 @@
 package com.serilum.playerdeathkick.events;
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 
 import com.serilum.playerdeathkick.config.ConfigHandler;
 import net.minecraft.ChatFormatting;
